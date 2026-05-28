@@ -1,0 +1,43 @@
+-->first i have made the folders , also installed parcel as a bundler 
+as dev dependencies.(npm i -D parcel)
+
+-->SomeShortCuts(which i used during my project)
+
+*command+option+C ==inspect in crome
+* Command+B= Bold
+* Command+U=Underline
+* Command+Z=undo
+* Node -v
+* Npx -v 
+* Npm -v
+* Npm install -D parcel   (-D is for dev dependency, it means it is only used at the development phase . parcel is a bundler similar like Vite)
+
+--
+
+
+
+Question : how rpm is different from the npc
+Answer : think like that renting a knife for cutting vegetables vs buying it , so npx is renting and npm is buying. When we installed the package using npx it stays for one time use and automatically uninstalled .
+
+--> i have also installed @babylonjs/core(most important),
+@babylonjs/gui(for user intraction like button etc),
+@babylonjs/loaders(for importing 3D assets like .OBJ,.STL assets)
+
+
+essential
+-----------
+1.setupGround()
+2.renderScene()
+
+
+
+physicalBody
+---------------
+1.createBody(). , box, ground,sphere,cylinder,capsule
+2.createLine(),
+3.createPoint(),
+
+
+
+// pink is x asis
+// blue is z axis

@@ -1,0 +1,1 @@
+{"mappings":"AAAA;;;;;;;;AAQA","sources":["app.css"],"sourcesContent":["html, body {\n  margin: 0;\n  padding: 0;\n  overflow: hidden;\n  width: 100%;\n  height: 100%;\n}\n\n#myCanva {\n  width: 100%;\n  height: 100%;\n  display: block;\n}\n"],"names":[],"version":3,"file":"app.75a90472.css.map","sourceRoot":"/__parcel_source_root/"}
